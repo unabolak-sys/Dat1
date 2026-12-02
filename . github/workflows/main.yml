@@ -1,4 +1,4 @@
-name: RDP Simpel (.NET & Node.js) - Fixed
+name: RDP Simpel (.NET & Node.js)
 
 on:
   workflow_dispatch:
